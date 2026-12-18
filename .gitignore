@@ -1,0 +1,14 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key
+
+# Claude Code local settings
+.claude/settings.local.json
